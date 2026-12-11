@@ -1,0 +1,722 @@
+{
+  "claims": [],
+  "fiction": true,
+  "hd": {
+    "strict": true
+  },
+  "id": "08_napi_terowongan",
+  "lang": "id",
+  "look": "mixed",
+  "output": {
+    "fps": 30,
+    "height": 1920,
+    "width": 1080
+  },
+  "profile": "id-viral",
+  "props": {
+    "cahaya": {
+      "at": [
+        -29.5,
+        1,
+        8
+      ],
+      "r": 0.3
+    },
+    "uang": {
+      "at": [
+        15.4,
+        1.15,
+        3.2
+      ],
+      "r": 0.3
+    }
+  },
+  "shots": [
+    {
+      "beat": "klaim",
+      "cam": [
+        {
+          "az": 0,
+          "el": 6,
+          "fov": 46,
+          "push": 1.05,
+          "size": "WS",
+          "sub": "raka"
+        },
+        {
+          "at": "word:tapi",
+          "az": 15,
+          "dur": 0.7,
+          "el": 3,
+          "fov": 32,
+          "lead": 0.3,
+          "move": "arc",
+          "size": "CU",
+          "sub": "raka"
+        }
+      ],
+      "name": "hook",
+      "overlays": [
+        {
+          "at": "word:menggali",
+          "dur": 1.8,
+          "kind": "callout",
+          "text": "SEKOP"
+        }
+      ],
+      "people": [
+        {
+          "act": "push",
+          "at": "penjara.sel24dalam",
+          "expr": "tired",
+          "who": "raka"
+        }
+      ],
+      "sfx": [
+        {
+          "at": "+0",
+          "src": "tick",
+          "vol": 0.35
+        },
+        {
+          "at": "+0.2",
+          "src": "whoosh",
+          "vol": 0.5
+        }
+      ],
+      "text": "Raka menggali terowongan *delapan belas meter* dari selnya, tapi bukan menuju *kebebasan*.",
+      "tod": "indoor"
+    },
+    {
+      "beat": "tokoh",
+      "cam": [
+        {
+          "az": 0,
+          "el": 5,
+          "fov": 42,
+          "push": 1.02,
+          "size": "MS",
+          "sub": "raka"
+        },
+        {
+          "at": "word:tembus",
+          "az": -90,
+          "dur": 0.6,
+          "ecu": true,
+          "el": 25,
+          "fov": 30,
+          "lead": 0.3,
+          "move": "arc",
+          "size": "ECU",
+          "sub": "prop:cahaya"
+        }
+      ],
+      "name": "tokoh",
+      "overlays": [
+        {
+          "at": "word:tembus",
+          "dur": 1.8,
+          "kind": "counter",
+          "pos": "mid",
+          "text": "18 METER"
+        }
+      ],
+      "people": [
+        {
+          "act": "walk",
+          "at": "penjara.tunnel",
+          "expr": "smirk",
+          "path": [
+            [
+              0,
+              -34,
+              8
+            ],
+            [
+              130,
+              -32,
+              8
+            ]
+          ],
+          "who": "raka"
+        }
+      ],
+      "sfx": [
+        {
+          "at": "+0",
+          "src": "tick",
+          "vol": 0.35
+        },
+        {
+          "at": "word:tembus",
+          "src": "pop",
+          "vol": 0.45
+        }
+      ],
+      "text": "Terowongan itu tembus ke *brankas* bank di seberang jalan.",
+      "tod": "indoor"
+    },
+    {
+      "beat": "korban",
+      "cam": [
+        {
+          "az": 0,
+          "el": 5,
+          "fov": 42,
+          "size": "MS",
+          "sub": "wulan"
+        },
+        {
+          "at": "word:miliar",
+          "az": 0,
+          "dur": 0.6,
+          "ecu": true,
+          "el": 38,
+          "fov": 30,
+          "lead": 0.3,
+          "size": "ECU",
+          "sub": "prop:uang"
+        }
+      ],
+      "name": "korban",
+      "overlays": [
+        {
+          "at": "word:dua",
+          "dur": 1.8,
+          "kind": "counter",
+          "pos": "mid",
+          "text": "Rp2 MILIAR"
+        }
+      ],
+      "people": [
+        {
+          "act": "point",
+          "at": "penjara.brankas",
+          "expr": "neutral",
+          "who": "wulan"
+        }
+      ],
+      "sfx": [
+        {
+          "at": "+0",
+          "src": "tick",
+          "vol": 0.35
+        },
+        {
+          "at": "word:dua",
+          "src": "pop",
+          "vol": 0.45
+        },
+        {
+          "at": "word:miliar",
+          "src": "pop",
+          "vol": 0.45
+        }
+      ],
+      "text": "Wulan, teller bank, menghitung *dua miliar rupiah* di brankas itu.",
+      "tod": "indoor"
+    },
+    {
+      "beat": "bukti",
+      "cam": [
+        {
+          "az": 0,
+          "el": 5,
+          "fov": 40,
+          "push": 0.94,
+          "size": "MS",
+          "sub": "raka"
+        }
+      ],
+      "name": "bukti",
+      "people": [
+        {
+          "act": "think",
+          "at": "penjara.sel24dalam",
+          "expr": "worried",
+          "who": "raka"
+        },
+        {
+          "act": "idle",
+          "at": "penjara.sel24dalam",
+          "dx": -2.0,
+          "expr": "neutral",
+          "who": "joko"
+        }
+      ],
+      "sfx": [
+        {
+          "at": "+0",
+          "src": "tick",
+          "vol": 0.35
+        }
+      ],
+      "text": "Tapi Raka tetap terkunci di penjara, dan uang itu tak bisa *dibelanjakan*.",
+      "tod": "indoor"
+    },
+    {
+      "beat": "penyelidik",
+      "cam": [
+        {
+          "az": -10,
+          "el": 5,
+          "fov": 42,
+          "size": "MS",
+          "sub": [
+            "raka",
+            "joko"
+          ]
+        },
+        {
+          "at": "word:selamat",
+          "az": -10,
+          "dur": 0.7,
+          "el": 3,
+          "fov": 32,
+          "lead": 0.3,
+          "move": "arc",
+          "size": "CU",
+          "sub": "joko"
+        }
+      ],
+      "name": "pulang",
+      "overlays": [
+        {
+          "at": "word:karung",
+          "dur": 1.8,
+          "kind": "callout",
+          "text": "KARUNG UANG"
+        }
+      ],
+      "people": [
+        {
+          "acts": [
+            [
+              0,
+              "present",
+              "smirk"
+            ],
+            [
+              60,
+              "idle",
+              "smirk"
+            ]
+          ],
+          "at": "penjara.sel24dalam",
+          "dx": -0.7,
+          "who": "raka"
+        },
+        {
+          "acts": [
+            [
+              0,
+              "idle",
+              "surprised"
+            ],
+            [
+              50,
+              "talk",
+              "surprised"
+            ]
+          ],
+          "at": "penjara.sel24dalam",
+          "dx": 1.0,
+          "talk": true,
+          "who": "joko"
+        }
+      ],
+      "sfx": [
+        {
+          "at": "+0",
+          "src": "tick",
+          "vol": 0.35
+        },
+        {
+          "at": "word:karung",
+          "src": "pop",
+          "vol": 0.45
+        },
+        {
+          "at": "word:selamat",
+          "src": "ding",
+          "vol": 0.4
+        }
+      ],
+      "text": "Raka merangkak pulang membawa *karung uang*, dan Joko hanya menatapnya. *Selamat!* Kau napi pertama yang membobol masuk.",
+      "tod": "indoor"
+    },
+    {
+      "beat": "penyelidik",
+      "cam": [
+        {
+          "az": 0,
+          "el": 6,
+          "fov": 46,
+          "push": 1.02,
+          "size": "WS",
+          "sub": "darma"
+        },
+        {
+          "at": "word:melewatkan",
+          "az": 10,
+          "dur": 0.7,
+          "el": 3,
+          "fov": 32,
+          "lead": 0.3,
+          "move": "pan",
+          "size": "CU",
+          "sub": "darma"
+        }
+      ],
+      "name": "patroli",
+      "overlays": [
+        {
+          "at": "word:sel",
+          "dur": 1.8,
+          "kind": "chip",
+          "text": "SEL 24"
+        }
+      ],
+      "people": [
+        {
+          "act": "walk",
+          "at": "penjara.koridor",
+          "expr": "neutral",
+          "path": [
+            [
+              0,
+              -12,
+              7
+            ],
+            [
+              120,
+              -9.5,
+              7
+            ]
+          ],
+          "who": "darma"
+        },
+        {
+          "act": "push",
+          "at": "penjara.sel24dalam",
+          "expr": "tired",
+          "who": "raka"
+        }
+      ],
+      "sfx": [
+        {
+          "at": "+0",
+          "src": "whoosh",
+          "vol": 0.5
+        },
+        {
+          "at": "+0",
+          "src": "tick",
+          "vol": 0.35
+        }
+      ],
+      "text": "Tiap malam, Darma berpatroli di koridor, tapi selalu melewatkan *sel dua puluh empat*.",
+      "tod": "indoor"
+    },
+    {
+      "beat": "penyelidik",
+      "cam": [
+        {
+          "az": 0,
+          "el": 6,
+          "fov": 46,
+          "size": "FS",
+          "sub": [
+            "darma",
+            "raka",
+            "joko"
+          ]
+        },
+        {
+          "at": "word:membalik",
+          "az": -10,
+          "dur": 0.7,
+          "el": 3,
+          "fov": 32,
+          "lead": 0.3,
+          "move": "arc",
+          "size": "CU",
+          "sub": "darma"
+        }
+      ],
+      "fx": [
+        {
+          "a": 1.2,
+          "at": "word:bersih",
+          "kind": "kick",
+          "z": 0.08
+        }
+      ],
+      "name": "geledah",
+      "people": [
+        {
+          "act": "point",
+          "at": "penjara.sel24",
+          "dx": -2.0,
+          "expr": "angry",
+          "who": "darma"
+        },
+        {
+          "act": "slump",
+          "at": "penjara.sel24dalam",
+          "expr": "worried",
+          "who": "raka"
+        },
+        {
+          "act": "idle",
+          "at": "penjara.sel24dalam",
+          "dx": -2.0,
+          "expr": "neutral",
+          "who": "joko"
+        }
+      ],
+      "sfx": [
+        {
+          "at": "+0",
+          "src": "tick",
+          "vol": 0.35
+        },
+        {
+          "at": "+0",
+          "src": "whoosh",
+          "vol": 0.5
+        },
+        {
+          "at": "word:bersih",
+          "src": "hit",
+          "vol": 0.45
+        }
+      ],
+      "text": "Suatu pagi, Darma menggeledah seluruh blok. Ia membalik kasur Raka, dan tidak ada apa-apa. *Bersih!*",
+      "tod": "indoor"
+    },
+    {
+      "beat": "penyebab",
+      "cam": [
+        {
+          "az": 0,
+          "el": 5,
+          "fov": 42,
+          "push": 0.93,
+          "size": "MS",
+          "sub": [
+            "darma",
+            "raka"
+          ]
+        },
+        {
+          "at": "word:sekop",
+          "az": 15,
+          "dur": 0.7,
+          "el": 3,
+          "fov": 32,
+          "lead": 0.3,
+          "move": "arc",
+          "size": "CU",
+          "sub": "raka"
+        }
+      ],
+      "fx": [
+        {
+          "a": 1.2,
+          "at": "word:ternyata",
+          "kind": "kick",
+          "z": 0.08
+        }
+      ],
+      "name": "penyebab",
+      "overlays": [
+        {
+          "at": "word:ternyata",
+          "dur": 1.8,
+          "kind": "callout",
+          "text": "SEKOP",
+          "pos": "tc"
+        }
+      ],
+      "people": [
+        {
+          "act": "present",
+          "at": "penjara.sel24",
+          "dx": -1.0,
+          "expr": "smirk",
+          "who": "darma"
+        },
+        {
+          "acts": [
+            [
+              0,
+              "idle",
+              "surprised"
+            ],
+            [
+              50,
+              "eureka",
+              "surprised"
+            ]
+          ],
+          "at": "penjara.sel24dalam",
+          "dx": 0.5,
+          "who": "raka"
+        }
+      ],
+      "sfx": [
+        {
+          "at": "+0",
+          "src": "tick",
+          "vol": 0.35
+        },
+        {
+          "at": "word:ternyata",
+          "src": "hit",
+          "vol": 0.45
+        },
+        {
+          "at": "word:sekop",
+          "src": "pop",
+          "vol": 0.45
+        }
+      ],
+      "text": "Ternyata, Darma sendiri yang memberi Raka *sekop* itu.",
+      "tod": "indoor",
+      "transition": "flash"
+    },
+    {
+      "beat": "penjelasan",
+      "cam": [
+        {
+          "az": 0,
+          "el": 6,
+          "fov": 46,
+          "push": 1.02,
+          "size": "WS",
+          "sub": "darma"
+        },
+        {
+          "at": "word:kotak",
+          "az": -10,
+          "dur": 0.7,
+          "el": 5,
+          "fov": 42,
+          "lead": 0.3,
+          "move": "arc",
+          "size": "MS",
+          "sub": "darma"
+        }
+      ],
+      "name": "kotak",
+      "overlays": [
+        {
+          "at": "word:kotak",
+          "dur": 1.8,
+          "kind": "callout",
+          "text": "KOTAK MAKAN SIANG",
+          "pos": "low"
+        }
+      ],
+      "people": [
+        {
+          "act": "walk",
+          "at": "penjara.gerbang",
+          "expr": "smirk",
+          "path": [
+            [
+              0,
+              28,
+              6.4
+            ],
+            [
+              150,
+              32,
+              6.4
+            ]
+          ],
+          "who": "darma"
+        }
+      ],
+      "sfx": [
+        {
+          "at": "+0",
+          "src": "tick",
+          "vol": 0.35
+        },
+        {
+          "at": "word:kotak",
+          "src": "pop",
+          "vol": 0.45
+        }
+      ],
+      "text": "Tiap pagi, uang itu keluar lewat *kotak makan siang* para sipir.",
+      "tod": "day"
+    },
+    {
+      "beat": "callback",
+      "cam": [
+        {
+          "az": 0,
+          "el": 6,
+          "fov": 46,
+          "push": 1.03,
+          "size": "FS",
+          "sub": [
+            "raka",
+            "darma"
+          ]
+        }
+      ],
+      "name": "bebas",
+      "overlays": [
+        {
+          "at": "word:setengah",
+          "dur": 1.8,
+          "kind": "counter",
+          "pos": "mid",
+          "text": "50 : 50"
+        }
+      ],
+      "people": [
+        {
+          "act": "wave",
+          "at": "road.A",
+          "expr": "happy",
+          "gaze": "cam",
+          "who": "raka"
+        },
+        {
+          "act": "wave",
+          "at": "road.A",
+          "dx": 2.0,
+          "expr": "smirk",
+          "who": "darma"
+        }
+      ],
+      "sfx": [
+        {
+          "at": "+0",
+          "src": "tick",
+          "vol": 0.35
+        },
+        {
+          "at": "word:bebas",
+          "src": "ding",
+          "vol": 0.45
+        }
+      ],
+      "text": "*Setengah* untuk mereka, *setengah* untuk Raka, saat ia *bebas* nanti.",
+      "tod": "golden"
+    }
+  ],
+  "style": "bongkar",
+  "theme": "penjara",
+  "title": "Narapidana yang Menggali Terowongan ke Bank",
+  "world": {
+    "interiorShots": [
+      "tokoh"
+    ]
+  }
+}

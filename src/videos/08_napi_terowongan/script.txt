@@ -1,0 +1,10 @@
+[hook] Raka menggali terowongan delapan belas meter dari selnya, tapi bukan menuju kebebasan.
+[tokoh] Terowongan itu tembus ke brankas bank di seberang jalan.
+[korban] Wulan, teller bank, menghitung dua miliar rupiah di brankas itu.
+[bukti] Tapi Raka tetap terkunci di penjara, dan uang itu tak bisa dibelanjakan.
+[pulang] Raka merangkak pulang membawa karung uang, dan Joko hanya menatapnya. Selamat! Kau napi pertama yang membobol masuk.
+[patroli] Tiap malam, Darma berpatroli di koridor, tapi selalu melewatkan sel dua puluh empat.
+[geledah] Suatu pagi, Darma menggeledah seluruh blok. Ia membalik kasur Raka, dan tidak ada apa-apa. Bersih!
+[penyebab] Ternyata, Darma sendiri yang memberi Raka sekop itu.
+[kotak] Tiap pagi, uang itu keluar lewat kotak makan siang para sipir.
+[bebas] Setengah untuk mereka, setengah untuk Raka, saat ia bebas nanti.
